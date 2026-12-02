@@ -1,0 +1,30 @@
+{
+  "name": "test",
+  "version": "1.0.0",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "commands": "node Utils/exportCommands.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "**~~ Tanki Server Click ~~ Power of Parkour ~~**   *Last updated: 13/01/2025 (Now with Captcha support)*   *Created by: Beaks, credits to hxz (Encryption/cypher.js)*",
+  "dependencies": {
+    "dotenv": "16.3.1",
+    "express": "^5.3.0",
+    "hpagent": "1.2.0",
+    "https-proxy-agent": "7.0.6",
+    "ky": "1.7.4",
+    "pako": "2.1.0",
+    "socket.io": "^4.5.4",
+    "socks-proxy-agent": "^10.1.0",
+    "ws": "8.11.0",
+    "zlib": "1.0.5"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "keywords": []
+}
